@@ -1,0 +1,9 @@
+document.querySelector(".RPS").addEventListener("click",function(){
+    window.location.href="../SPScGame/index.html";
+});
+document.querySelector(".TTT").addEventListener("click",function(){
+    window.location.href="../ticTacToeProject/index.html";
+});
+document.querySelector(".MCF").addEventListener("click",function(){
+    window.location.href="../MCFGame/index.html";
+});
